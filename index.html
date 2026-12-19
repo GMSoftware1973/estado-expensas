@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src 'self' file:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Los Ceibos · MultiCondominio</title>
+<style>*{box-sizing:border-box}
+:root{--bg:#f2f6f6;--ink:#163741;--muted:#556e77;--line:#dbe6e6;--accent:#087865;--deep:#163c42;--mint:#9ae6d2;--rust:#b44524;--blue:#216591;--radius:15px;font:15px/1.42 "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p{margin:0}
+body{min-height:100vh}
+button,select{font:inherit;cursor:pointer;background:none;border:0;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font-weight:600}
+button,select,.entry{transition:background-color .16s,color .16s,border-color .16s}
+button:focus-visible,select:focus-visible,.entry:focus-visible{outline:3px solid #34b4a4;outline-offset:2px;z-index:2}
+button:disabled{cursor:default;opacity:.45}
+.icon{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.9}
+.wrap{width:min(1220px,93%);margin:auto}
+header{background:var(--deep);color:white}
+.top,.brand,nav,.tools,.demo,.bar,.actions,.last,.heading,.filters,.section-title,.home,.badge,footer,.pick,.legend,.houseTitle,.project,.detail-head,.money,.switch,.meta,.phoneBar,.stat-head{display:flex;align-items:center}
+.top{height:70px;justify-content:space-between;gap:28px}
+.brand{font-size:21px;letter-spacing:-.65px;font-weight:700}
+.brand svg{width:37px;margin-right:11px}
+.brand span{color:var(--mint)}
+nav{align-self:stretch;gap:16px}
+nav button{color:#cce1df;height:100%;position:relative;padding:0 16px;font-size:14.5px}
+nav button:hover{color:white;background:#ffffff09}
+nav button[aria-current]{color:#a1f1dc}
+nav button[aria-current]:after{content:"";position:absolute;bottom:0;height:3px;border-radius:4px 4px 0 0;inset-inline:7px;background:#91ecd4}
+.tools{gap:18px}
+.demo{gap:7px;font-size:13px;color:#d6e9e8;font-weight:500}
+.demo b,.badge:before{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.demo b{background:#f2c675}
+#mobile{border:1px solid #537478;border-radius:9px;color:#effffd;font-size:13px;min-height:36px;padding:0 12px}
+#mobile:hover{background:#ffffff15}
+#mobile .icon{width:16px}
+.hero{margin-top:25px;position:relative;isolation:isolate;overflow:hidden;border-radius:18px;background:linear-gradient(105deg,#e0f4ed 0%,#d9f3ed 47%,#bce9e5);height:161px;display:flex;align-items:center;padding:0 34px}
+.vista{position:absolute;height:100%;right:0;bottom:0;z-index:-1}
+.overline{font-size:11.5px;font-weight:700;color:#096c60;letter-spacing:1.75px;text-transform:uppercase}
+h1{font-size:clamp(28px,2.5vw,36px);line-height:1.17;letter-spacing:-1.1px;margin:8px 0 12px}
+.last{font-size:13.5px;gap:6px;color:#456561}
+.last .icon{width:16px;height:16px}
+.bar,.heading,.phoneBar,footer,.detail-head{justify-content:space-between;gap:12px}
+.bar{margin:26px 0 16px}
+h2{font-size:24px;line-height:1.25;letter-spacing:-.6px}
+h3{font-size:18px;line-height:1.3;letter-spacing:-.35px}
+.sub,.meta{font-size:13px;color:var(--muted);margin-top:5px}
+.actions{gap:10px}
+.btn,.square,.pick,.select{min-height:41px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;border:1px solid #d1dfdf;border-radius:10px;background:white;gap:9px;white-space:nowrap}
+.btn{padding:0 16px}
+.square{width:41px}
+.btn .icon,.square .icon,.pick .icon,.select .icon{color:var(--accent);width:18px}
+.btn:hover,.square:hover,.pick:hover,.select:hover{background:#ebfaf6;border-color:#8ccfbf}
+.primary{background:var(--accent);border-color:var(--accent);color:white}
+.primary .icon{color:inherit}
+.primary:hover{background:#066653;border-color:#066653}
+.select{position:relative}
+.select select{position:relative;z-index:1;min-height:40px;padding:0 36px 0 41px;appearance:none;border-radius:inherit;font-weight:600;width:100%}
+.select .icon{position:absolute;left:14px}
+.select .icon:last-child{left:auto;right:12px;width:16px;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.stat,.panel,.project{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 4px #1c414004}
+.stat{padding:17px 20px 19px;position:relative;isolation:isolate;overflow:hidden}
+.stat-head{color:var(--muted);font-size:14px;font-weight:600;gap:9px}
+.stat .box,.home .box,.project .box{background:#e1f6ef;color:var(--accent);display:grid;place-items:center;width:32px;height:32px;border-radius:10px}
+.stat .box .icon{width:18px}
+.money{gap:7px;margin-top:11px;font-size:clamp(22px,2.05vw,29px);font-weight:700;letter-spacing:-.75px;line-height:1.1;align-items:baseline}
+.money small{font-size:.61em;font-weight:600;letter-spacing:0}
+.stat.main{background:linear-gradient(110deg,#096c5e,#087b6b);color:white;border-color:transparent}
+.stat.main .stat-head{color:#e1fff6}
+.stat.main .box{color:#c2ffee;background:#ffffff25}
+.stat.main:before,.stat.main:after{content:"";position:absolute;border-radius:50%;width:150px;height:150px;border:23px solid #bcffe60e;z-index:-1;top:-43px;right:-107px}
+.stat.main:after{width:205px;height:205px;right:-146px;top:-96px}
+.stat.red .box,.due{background:#fff0e9;color:var(--rust)}
+.red .money,.redText{color:var(--rust)}
+.stat.green .money,.greenText{color:#087863}
+.stat.total .box{color:#2e6886;background:#ebf4fa}
+.panel{margin-top:22px;overflow:hidden}
+.heading{padding:19px 22px}
+.section-title{gap:10px}
+.section-title>.icon{color:var(--accent);width:21px;height:21px}
+.filters{gap:6px}
+.filters button{font-size:13px;color:var(--muted);border-radius:9px;padding:8px 13px;gap:7px}
+.filters button:hover{background:#eef7f4}
+.filters button.on{background:#dff5ed;color:#066c57}
+.filters span{font-size:12px;background:#eff3f5;border-radius:6px;min-width:21px;padding:1px 5px;text-align:center}
+.filters .on span{background:#c3ebdd}
+.filters button i{display:none}
+.gridrow{display:grid;align-items:center;gap:10px;grid-template-columns:1.23fr repeat(4,1fr) 1.2fr 24px;text-align:right;padding:0 22px}
+.gridrow>span:first-child{text-align:left}
+.gridrow .status{justify-self:start;margin-left:27%}
+.cols{background:#f4f8f9;color:var(--muted);min-height:40px;font-size:12.5px;font-weight:600;border-block:1px solid #e6eeee}
+.entry{width:100%;min-height:55px;border-bottom:1px solid #e7eeee;font-size:14px;font-weight:500;cursor:pointer;justify-content:stretch}
+.entry:hover{background:#f0fbf7}
+.entry:last-child{border-bottom:0}
+.entry>.icon{justify-self:end;width:17px;color:#719093}
+.entry:hover>.icon{color:var(--accent)}
+.home{font-weight:650;gap:12px}
+.home .box{background:#ecf7f4;width:31px;height:31px;border-radius:9px}
+.home .icon{width:17px;height:17px}
+.badge{width:max-content;gap:7px;border-radius:20px;font-size:12px;font-weight:600;padding:5px 11px;line-height:1.3;white-space:nowrap}
+.badge:before{content:"";width:6px;height:6px}
+.paid{background:#e1f7ed;color:#077456}
+.plus{background:#e8f2fc;color:#22638d}
+.zero{color:#90a5ab}
+.entry .greenText,.entry .redText{font-weight:650}
+footer{font-size:12.5px;color:var(--muted);padding:24px 3px 34px}
+.houseTitle,.switch{gap:8px}
+.houseTitle .pick{padding:0 13px;font-size:19px;letter-spacing:-.4px}
+.pick .icon{color:var(--accent)}
+.houseTitle>.badge{margin-left:5px}
+.meta{gap:8px}
+.meta .icon{height:15px;width:15px}
+.matrix{padding:0 20px 18px}
+.year,.months{display:grid;grid-template-columns:54px repeat(12,minmax(0,1fr));gap:5px;margin-bottom:5px;align-items:center;text-align:center;font-size:13px}
+.months{color:var(--muted);font-size:12px;font-weight:600}
+.month{border-radius:6px;min-height:34px;font-weight:600;display:grid;place-items:center;color:#627782;background:#edf2f3}
+button.month:hover,.month.active{outline:2px solid #11594f;outline-offset:0}
+.normal{background:#d9f2e9;color:#0e6d57}
+.over{background:#097663;color:white}
+.pending{background:#ffe6d7;color:#a9401c}
+.manual{background:#fff0c0;color:#775415}
+.wait{background:#ffebd3;color:#974917}
+.legend{gap:14px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.legend b{border-radius:3px;width:12px;height:12px}
+.note{display:flex;gap:8px;font-size:13px;color:var(--muted);align-items:flex-start;line-height:1.5}
+.note>.icon{width:16px;margin-top:1px}
+.matrix .note{margin-top:15px}
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start}
+.split .panel{margin-top:18px}
+.tiny{padding:7px 10px;font-size:13px;color:var(--accent);background:#e8f7f2;border-radius:8px}
+.tiny:hover{background:#d4f1e7}
+.tiny .icon{width:14px;height:14px}
+table{width:100%;border-spacing:0;font-size:14px}
+th,td{padding:12px 22px;text-align:left;border-top:1px solid #e6eeee}
+th{background:#f4f8f9;font-size:12.5px;color:var(--muted);font-weight:600}
+tr>*:last-child{text-align:right}
+.empty{text-align:center;padding:23px 12px;color:var(--muted);font-size:14px}
+.detail{padding:15px 22px;border-top:1px solid #e6eeee}
+.detail p,.detail strong{font-size:14px}
+.detail p{font-size:13px;color:var(--muted);margin-top:6px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.project{padding:18px;text-align:left;justify-content:flex-start;gap:13px;min-width:0}
+.project .box{width:42px;height:42px;flex:none}
+.project .box .icon{width:22px;height:22px}
+.project small{display:block;font-weight:400;font-size:13px;margin-top:3px;color:var(--muted)}
+.project:hover,.project.on{background:#edfbf6;border-color:#118c77}
+.project.on{box-shadow:inset 0 0 0 1px #118c77}
+.project>.icon{margin-left:auto;color:var(--accent)}
+.projects+.stats{margin-top:16px}
+.aporte .gridrow{grid-template-columns:1.3fr repeat(3,1fr) 1.1fr 24px}
+dialog{border:none;border-radius:20px;box-shadow:0 20px 60px #08282a38;padding:0;color:var(--ink);width:min(440px,94vw);background:var(--bg)}
+dialog::backdrop{background:#0a242cca;backdrop-filter:blur(4px)}
+.phoneBar{padding:12px 17px;background:white}
+.phoneBar .square{width:35px;min-height:35px}
+#phone{width:410px}
+iframe{width:100%;height:min(790px,80dvh);border:0;display:block}
+.houses{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;padding:16px}
+.houses button{min-height:56px;background:white;border-radius:10px;border:1px solid var(--line)}
+.houses .on,.houses button:hover{background:var(--accent);color:white}
+#notice{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--deep);color:white;padding:12px 20px;border-radius:11px;width:max-content;max-width:88vw;z-index:8;box-shadow:0 4px 20px #17394632}
+#notice:empty,.compact,.onlyMobile{display:none}
+@media(min-width:1500px){.wrap{max-width:1300px}.hero{height:177px}}
+@media(max-width:1080px){.wrap{width:94%}.top{gap:12px}nav{gap:1px}nav button{padding-inline:11px}.vista{right:-40px}.tools{gap:12px}.stat{padding:15px}.stats{gap:11px}.gridrow .status{margin-left:14%}.legend{gap:8px}.heading{padding:16px}.matrix{padding-inline:15px}.gridrow{padding-inline:15px}.bar h2{font-size:22px}}
+@media(max-width:920px){#mobile{display:none}.vista{height:87%;right:-54px}.hero{height:143px;padding-left:24px}.brand{font-size:19px}.entry{font-size:13px}.stat-head{font-size:13px}.money{font-size:21px}.stat{padding:13px}.heading{flex-wrap:wrap}.filters button{padding-inline:10px}.gridrow .status{margin-left:8%}.gridrow{grid-template-columns:1.2fr repeat(4,1fr) 1.25fr 14px}.legend{width:100%}.split{grid-template-columns:1.15fr 1fr}.entry .home{gap:7px}.year,.months{font-size:12px}.cols{font-size:12px}.btn,.select{font-size:13px}.houseTitle>.badge{display:none}}
+
+@media(max-width:760px){
+.wrap{width:calc(100% - 32px);max-width:600px}
+.top{height:59px}
+.brand{font-size:18px}
+.brand svg{width:31px;margin-right:8px}
+.demo{font-size:11px;gap:5px}
+.demo b{width:6px;height:6px}
+nav{position:fixed;bottom:0;left:0;right:0;justify-content:space-around;z-index:5;gap:0;background:#fff;padding:6px 10px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -3px 14px #183c4209;border-top:1px solid var(--line)}
+nav button{color:var(--muted);gap:3px;flex-direction:column;width:31%;height:51px;font-size:11.5px;border-radius:11px}
+nav button .icon{height:20px;width:20px}
+nav button[aria-current],nav button:hover{color:var(--accent);background:#e3f6ef}
+nav button[aria-current]:after{display:none}
+.hero{margin-top:15px;border-radius:14px;height:135px;align-items:flex-start;padding:15px 16px}
+.vista{height:57%;right:-8px}
+.overline{font-size:9px;letter-spacing:1.35px}
+h1{font-size:23px;margin:4px 0 6px;letter-spacing:-.75px}
+.last{font-size:11px;gap:4px}
+.last .icon{width:13px;height:13px}
+.bar{flex-wrap:wrap;margin:19px 0 12px;gap:11px}
+.bar h2{font-size:20px}
+.sub{margin-top:3px;font-size:12px}
+.actions{width:100%;gap:8px}
+.select,.btn{flex:1;min-width:0;min-height:41px}
+.btn{padding:0 10px}
+.select select{padding:0 27px 0 35px;font-size:13px;text-align:center}
+.select .icon{left:11px}
+.select .icon:last-child{right:10px;left:auto}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{padding:12px 13px;border-radius:12px}
+.stat-head{font-size:12px;gap:6px}
+.stat .box{width:25px;height:25px;border-radius:8px}
+.stat .box .icon{width:15px}
+.money{font-size:clamp(17px,5vw,23px);letter-spacing:-.5px;gap:5px;margin-top:8px}
+.money small{font-size:.68em}
+.panel,.split .panel{border-radius:13px;margin-top:15px}
+.heading{padding:14px 13px;gap:12px}
+h3{font-size:16px}
+.section-title{gap:7px}
+.section-title>.icon{width:18px}
+.filters{width:100%;justify-content:space-between;gap:2px;background:#f1f6f6;border-radius:10px;padding:3px}
+.filters button{padding:8px 5px;flex:auto;gap:4px;font-size:12px;white-space:nowrap;border-radius:8px}
+.filters button.on,.filters button:hover{background:var(--accent);color:white}
+.filters span{display:none}
+.filters .on span{display:block;padding:0 4px;min-width:17px;font-size:11px;background:#ffffff29;color:white}
+.cols,.wide{display:none}
+.onlyMobile{display:inline-flex}
+.gridrow.entry,.aporte .gridrow.entry{grid-template-columns:minmax(0,1fr) auto 14px;gap:9px;padding:12px 14px;min-height:68px;font-size:14px;border-top:1px solid #e5eeee;border-bottom:none}
+.home .box{width:34px;height:34px}
+.home .icon{width:18px;height:18px}
+.entry .home{gap:10px}
+.home .onlyMobile{display:block;font-size:11.5px;color:var(--muted);font-weight:400;margin-top:3px}
+.entry .status{justify-self:end;margin:0;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.badge{font-size:11px;padding:4px 8px}
+.status .onlyMobile{font-size:12px;font-weight:600}
+.switch{width:100%;justify-content:space-between}
+.houseTitle .pick{font-size:17px;gap:9px}
+.houseTitle .badge{display:flex}
+.square{min-width:41px;min-height:41px}
+.meta{font-size:12px;margin-top:7px}
+.split{display:block}
+.matrix{padding:0 12px 12px}
+.months{display:none}
+.year{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px 3px;background:white;margin:0 0 10px;font-size:11px}
+.year>strong{text-align:left;grid-column:1/-1;font-size:14px;padding-top:6px;border-top:1px solid var(--line)}
+.month{display:flex;flex-direction:column;gap:1px;font-size:11px;min-height:46px;line-height:1.2}
+.month small{font-size:10.5px;opacity:.95;font-weight:500}
+.legend{gap:7px 12px}
+.legend span{font-size:11px}
+.legend b{width:10px;height:10px}
+.note{font-size:12px}
+.detail{padding:13px}
+th,td{padding:11px 14px}
+.projects{grid-template-columns:1fr;gap:8px}
+.project{padding:13px;gap:11px;font-size:14px;border-radius:12px}
+.project .box{width:35px;height:35px}
+.project small{font-size:12px}
+footer{flex-direction:column;gap:4px;padding:18px 0 calc(92px + env(safe-area-inset-bottom));font-size:11px}
+}
+@media(min-width:480px) and (max-width:760px){.vista{height:72%}.hero{height:153px}.stat{padding:15px 18px}.stat-head{font-size:14px}.filters button{font-size:13px}.filters span{display:block}}
+@media(max-width:370px){.wrap{width:calc(100% - 22px)}.brand{font-size:16px}.brand svg{width:27px}.demo{font-size:10px}.hero{padding-inline:12px}.stat{padding:10px 9px}.stat-head{font-size:11px}.money{font-size:16px}.actions .btn{padding:0 4px}.actions .btn,.select select{font-size:12px}.filters button{font-size:11px}.filters .on span{display:none}.home .onlyMobile{font-size:10.5px}.entry .home{gap:6px}.home .box{width:28px;height:28px}.gridrow.entry,.aporte .gridrow.entry{padding-inline:10px;gap:5px}.month{font-size:10px}.houseTitle .badge{display:none}.stat .box{width:22px;height:22px}.vista{height:54%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.summaryNote{margin:16px 2px 0}.legend .na{background:#edf2f3}
+[hidden]{display:none!important}
+@media(min-width:761px){.anterior .gridrow{grid-template-columns:1.2fr repeat(5,1fr) 1.16fr 16px}}
+@media(min-width:761px) and (max-width:875px){.anterior .gridrow{gap:4px;padding-inline:10px}.anterior .home .box{display:none}.anterior .gridrow .status{margin-left:0}.month{font-size:11px}}
+@media(max-width:760px){.houseTitle .pick{padding:0 9px}.houseTitle{gap:5px}.houseTitle>.badge{margin-left:0}.heroText{position:relative}.split{display:flex;flex-direction:column-reverse;gap:0}.split .panel{width:100%}#deposits{scroll-margin-top:8px}.btn{font-size:13px}.filters button{min-height:36px}.stat-head .box{flex-shrink:0}}
+
+@media(max-width:760px){.hero{height:158px}.vista{height:75px;right:0}.filters button{min-height:38px}.gridrow.entry{scroll-margin-bottom:80px}.actions{display:grid;grid-template-columns:1fr 1fr}.actions .btn{padding:0 4px;gap:6px}.select select{padding:0 24px 0 30px}.select .icon{left:9px;width:16px}.select .icon:last-child{right:8px;width:14px}.houseTitle .pick{gap:6px}}
+@media(min-width:480px) and (max-width:760px){.vista{height:95px;right:-17px}.hero{height:169px}}
+@media(min-width:761px) and (max-width:985px){.bar{flex-wrap:wrap}.hero .vista{height:12.8vw;right:-14px}.houseTitle .pick{padding:0 9px}.houseTitle{gap:6px}.houseTitle>.badge{display:none}}
+@media(max-width:390px){.houseTitle>.badge{display:none}.btn{font-size:12px}.select select{font-size:12px}.money{font-size:clamp(16px,5vw,19px)}.stat-head{font-size:11px}}
+@media(max-width:350px){.select .icon:first-child{display:none}.select select{padding-left:4px}.actions .btn .icon{width:15px}.filters button{padding-inline:3px}.month{font-size:9.5px}.year{gap:4px 2px}.money{gap:3px}.hero{height:154px}.vista{height:70px}.filters button{font-size:10.5px}.houseTitle .pick{font-size:16px}}
+@media(min-width:761px) and (max-width:920px){.stat-head{font-size:12px;gap:5px}.stat .box{width:26px;height:26px}.money{font-size:19px;gap:5px}.stat{padding:12px}.entry .badge{padding-inline:8px}.btn{padding-inline:11px}}
+@media(max-width:460px){.bar>.btn{flex:1 0 100%;min-height:42px;font-size:13px}}
+@media(min-width:461px) and (max-width:760px){.bar>.btn{flex:none}}
+@media(min-width:761px){header{position:sticky;top:0;z-index:5}html{scroll-padding-top:82px}}
+@media(max-width:760px){html{scroll-padding-bottom:calc(68px + env(safe-area-inset-bottom))}.bar>.btn{padding-inline:12px}.houseTitle>.badge{display:none}}
+@media(min-width:420px) and (max-width:760px){.houseTitle>.badge{display:flex}}
+@media(min-width:480px) and (max-width:570px){.vista{height:86px}}
+@media(min-width:986px) and (max-width:1060px){.hero .vista{height:94%;right:-20px}}
+</style></head>
+<body>
+<!-- ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+-
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><symbol id="i-LayoutGrid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol><symbol id="i-House" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol><symbol id="i-Clock3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h4"/></symbol><symbol id="i-Smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol><symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-CalendarDays" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol><symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol><symbol id="i-Wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol><symbol id="i-ChartNoAxesCombined" viewBox="0 0 24 24"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></symbol><symbol id="i-CircleAlert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></symbol><symbol id="i-HandCoins" viewBox="0 0 24 24"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></symbol><symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-ChevronLeft" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-ArrowLeft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="i-Fence" viewBox="0 0 24 24"><path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M6 8h4"/><path d="M6 18h4"/><path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M14 8h4"/><path d="M14 18h4"/><path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/></symbol><symbol id="i-Lamp" viewBox="0 0 24 24"><path d="M12 12v6"/><path d="M4.077 10.615A1 1 0 0 0 5 12h14a1 1 0 0 0 .923-1.385l-3.077-7.384A2 2 0 0 0 15 2H9a2 2 0 0 0-1.846 1.23Z"/><path d="M8 20a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1z"/></symbol><symbol id="i-Info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol><symbol id="i-ReceiptText" viewBox="0 0 24 24"><path d="M13 16H8"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/></symbol><symbol id="i-CircleCheck" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol></defs></svg>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#a3edd8"/><path d="M7.5 18 20 7.5 32.5 18M11 16.5V31h18V16.5M20 30.5V21l6-5m-6 5-6-5" stroke="#174642" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>Multi<span>Condominio</span></div>
+<nav aria-label="Secciones">
+<button data-nav="resumen"><i data-i="LayoutGrid"></i>Resumen</button><button data-nav="casas"><i data-i="House"></i>Casas</button><button data-nav="aportes"><i data-i="Layers"></i>Aportes</button>
+</nav>
+<div class="tools"><span class="demo"><b></b>Datos ficticios</span><button id="mobile" title="Probar la vista móvil" aria-label="Probar la vista móvil"><i data-i="Smartphone"></i>Vista móvil</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<svg class="vista" viewBox="0 0 720 172" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="montes" x2="1" y2=".2"><stop stop-color="#b0dfd2" stop-opacity="0"/><stop offset=".38" stop-color="#b0dfd2"/><stop offset="1" stop-color="#7ac0b2"/></linearGradient>
+<linearGradient id="tierra"><stop stop-color="#80c2a5" stop-opacity="0"/><stop offset=".26" stop-color="#68b99b"/><stop offset="1" stop-color="#368f78"/></linearGradient>
+<linearGradient id="tronco" x2=".4" y2="1"><stop stop-color="#67bf93"/><stop offset="1" stop-color="#187467"/></linearGradient>
+<linearGradient id="teja" x2=".3" y2="1"><stop stop-color="#fcaa77"/><stop offset="1" stop-color="#dd7952"/></linearGradient>
+<linearGradient id="luz" x2=".7" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#f8ebd3"/></linearGradient>
+<pattern id="lamas" width="4" height="1" patternUnits="userSpaceOnUse"><path stroke="#c16744" d="M0 0v2"/></pattern>
+<g id="arbol">
+<path d="M0 75C-17 74-24 63-20 46C-16 29-13 0 0 0S17 31 20 45S22 74 0 75" fill="url(#tronco)"/>
+<path d="M0 0Q-17 58 4 75Q-25 73-20 46Q-12 0 0 0" fill="#126653" opacity=".25"/>
+<path d="M0 101V25M0 57l11-14M0 48l-9-12M0 68l-12-12" fill="none" stroke="#215d51" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g id="copa"><path fill="#379177" d="M0 77C-38 78-45 56-33 34C-31 12-5 -3 10 7Q28 12 28 30C51 49 33 81 0 77"/><path fill="#66b884" d="M-33 34C-31 12-5-3 10 7C23 17 25 28 10 40C-4 55-33 64-33 34"/><path d="M0 106V30M0 53l-17-16M0 62l16-18M0 71l-24-17" stroke="#1c6056" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g id="palm">
+<path d="M0 111Q-8 52 2 0" stroke="#76593c" fill="none" stroke-width="5"/>
+<path d="M0 0Q-8-26-50-10Q-22-12 0 0M0 0Q-40-12-45 27Q-32 7 0 0M0 0Q-28 8-19 39Q-16 22 0 0M0 0Q3-36 32-31Q12-22 0 0M0 0Q-8-33-30-30Q-10-14 0 0" fill="currentColor"/>
+<path d="M0 0Q22-29 49-6Q24-11 0 0M0 0Q35-9 40 20Q26 6 0 0M0 0Q25 7 20 37Q12 15 0 0" fill="currentColor"/>
+</g>
+<g id="vidrio">
+<path fill="#194951" d="M0 0h32v30H0z"/><path d="M2 2h28v25H2z" fill="#407779"/><path d="M2 25L26 2h4v4L9 27H2" fill="#679793"/>
+<path d="M16 1v27" stroke="#193e46" stroke-width="2"/><path d="M-2 29h36" stroke="white" stroke-width="3"/>
+</g>
+<g id="casa">
+<path fill="#dfcfb4" d="M3 39L48 3l44 36v83H3z"/>
+<path fill="url(#luz)" d="M7 39L48 6l40 34v82H7z"/>
+<path fill="#e2d6bc" d="M88 39h85v83H88z"/>
+<path fill="#b7a78d" d="M88 39h85v8H88z"/>
+<path fill="url(#teja)" d="M48 0h93l40 38H92z"/>
+<path d="M58 3l38 33M76 3l37 33M94 3l37 33M112 3l36 33M129 3l36 33" fill="none" stroke="#c67151" stroke-width="1.1" opacity=".5"/>
+<path d="M-3 40L48 0l46 39h88" stroke="#17484b" stroke-width="6" stroke-linejoin="round" fill="none"/>
+<path d="M31 25h32v40H31z" fill="#e9a66b"/><path d="M31 25h32v40H31z" fill="url(#lamas)"/>
+<use href="#vidrio" transform="translate(17 39) scale(.74 .84)"/><use href="#vidrio" transform="translate(55 39) scale(.74 .84)"/>
+<use href="#vidrio" transform="translate(99 49) scale(.83 .66)"/><use href="#vidrio" transform="translate(136 49) scale(.83 .66)"/>
+<path d="M9 74h78v48H9z" fill="#f4e5cf"/><path d="M15 79h27v43H15z" fill="#265454"/><path d="M19 82h18v40H19z" fill="#ad6348"/><path d="M33 100v8" stroke="#fde3a7" stroke-width="2"/>
+<use href="#vidrio" transform="translate(49 82) scale(.94 1.05)"/>
+<path fill="#38706d" d="M98 79h65v43H98z"/><path d="M101 82h59v40h-59z" fill="#487e76"/>
+<path stroke="#30635e" d="M101 88h59m-59 7h59m-59 7h59m-59 7h59m-59 7h59"/>
+<path d="M-2 66h96v8H-2zm96 4h85v6H94z" fill="#20565a"/>
+<path d="M-1 74h95v3H-1z" fill="white"/><path d="M5 77h6v45H5zm79 0h6v45h-6z" fill="#fff8e8"/>
+<path d="M14 55v11m66-11v11M14 56h66M29 56v10m18-10v10m17-10v10" fill="none" stroke="#255654" stroke-width="1.8"/>
+<path fill="#166356" d="M39 122q-3-25 15-13q13-17 19 1q18-7 18 12z"/>
+<path d="M-3 122q0-24 13-20q-2 16-13 20M0 122q0-16-10-19q-8 13 10 19" fill="#287962"/>
+</g>
+<g id="arbusto"><path fill="currentColor" d="M0 22C-3 5 11 4 19 11C21-7 45-5 49 10Q66-2 70 22"/></g>
+</defs>
+<circle cx="456" cy="59" r="38" fill="#ffda91"/>
+<path fill="#fff" opacity=".86" d="M120 62q4-10 21-8q17-22 33-1q24-3 28 9zm172-33q4-7 17-6q19-21 31 0q20-3 28 6zm228 23q3-12 18-10q9-24 32-7q10-3 17 9q22-1 24 8z"/>
+<path fill="url(#montes)" opacity=".6" d="M0 134Q127 67 193 89Q254 56 300 90Q364 41 455 89Q524 69 560 79Q649 16 730 48V172H0z"/>
+<path fill="url(#montes)" d="M60 138Q190 88 278 104Q325 85 453 110Q541 49 588 99Q647 58 733 78V172H60z"/>
+<g fill="none" stroke="#417b78" stroke-width="1.7" stroke-linecap="round"><path d="M232 43q6 0 8 5q2-6 9-7m8-13q5 0 6 4q1-5 7-6m294-6q6-1 8 4q1-5 7-6"/></g>
+<use href="#arbol" transform="translate(177 90) scale(.62)"/><use href="#copa" transform="translate(222 78) scale(.75)"/><use href="#arbol" transform="translate(252 62) scale(.92)"/>
+<use href="#palm" transform="translate(483 56) scale(.87)" color="#288673"/>
+<use href="#arbol" transform="translate(677 55) scale(.97)"/>
+<use href="#casa" transform="translate(237 76) scale(.63)"/>
+<use href="#casa" transform="translate(476 60) scale(.77)"/>
+<use href="#arbol" transform="translate(326 83) scale(.77)"/>
+<use href="#casa" transform="translate(337 41) scale(.94)"/>
+<path fill="url(#tierra)" d="M28 157L167 148 270 152 412 155 625 150 735 145V172H0z"/>
+<path fill="#c3dbbd" d="M355 156h18l-35 16h-49zm74 0h60l64 16H414zM552 154h47l50 18h-50z"/>
+<use href="#palm" transform="translate(631 45) scale(1.06)" color="#116457"/>
+<use href="#copa" transform="translate(714 48) scale(1.16)"/>
+<use href="#arbusto" transform="translate(162 138) scale(.76)" color="#519974"/><use href="#arbusto" transform="translate(194 132) scale(1.15)" color="#267d62"/>
+<use href="#arbusto" transform="translate(263 145) scale(.77)" color="#459d75"/><use href="#arbusto" transform="translate(303 141) scale(.8)" color="#146d5b"/>
+<use href="#arbusto" transform="translate(560 146) scale(.55)" color="#458d6d"/><use href="#arbusto" transform="translate(604 130) scale(1.55)" color="#267961"/>
+<use href="#arbusto" transform="translate(641 137) scale(1.8)" color="#11594e"/>
+<path d="M671 171q-43-4-49-33q34 12 49 33q-19-34-4-53q13 19 4 53q11-35 31-37q-5 28-31 37" fill="#77c498"/>
+</svg>
+
+<div class="heroText"><div class="overline">Estado de expensas</div>
+<h1>Condominio Los Ceibos</h1>
+<div class="last"><i data-i="Clock3"></i>Actualizado el 19 dic 2026 <span>·</span> 10:30</div></div>
+</section>
+<div id="view"></div>
+<footer><span>Condominio Los Ceibos · 19 casas</span><span>Demostración local con datos ficticios</span></footer>
+</main>
+<dialog id="phone"><div class="phoneBar"><strong>Vista móvil</strong><button class="square" data-close="phone" aria-label="Cerrar vista móvil"><i data-i="X"></i></button></div><div id="frame"></div></dialog>
+<dialog id="picker"><div class="phoneBar"><strong>Elegí una casa</strong><button class="square" data-close="picker" aria-label="Cerrar selector"><i data-i="X"></i></button></div><div class="houses"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<script>// Informe local A4. No se transmite el contenido del informe.
+function download(){
+ const isHouse=state.page==='casas',extra=state.page==='aportes', project=projects[state.project];
+ const all=extra?contributions(project):accounts();
+ const selected=isHouse?[all[state.house-1]]:all;
+ const r=selected[0],filter=extra?state.contrib:state.status;
+ const list=isHouse?r.items.filter(e=>e.amount&&(!state.month||e.k===state.month)).reverse():all.filter(e=>!filter||e.status===filter);
+ const names=extra?['Todas','Pagado','Pendiente']:statuses;
+ const title=isHouse?label(r.id)+'  ·  '+statuses[r.status]:extra?project.title:'Resumen general';
+ const sub=extra?'Aporte extraordinario  ·  '+monthName(project.date):period()+'  ·  Expensas ordinarias';
+ const stats=extra?[['Recaudado',sum(all,'paid')],['Esperado',sum(all,'expected')],['Pendiente',sum(all,'debt')]]:[['Total pagado',sum(selected,'paid')],['Total teórico',sum(selected,'expected')],['Deuda estimada',sum(selected,'debt')],['A favor',sum(selected,'credit')]];
+ const detail=isHouse?'Depósitos  ·  '+(state.month?monthName(state.month):period()):'Estado por casa  ·  '+names[filter]+' ('+list.length+')';
+ const columns=isHouse?['Fecha','Monto (Bs)']:extra?['Casa','Esperado','Pagado','Pendiente','Estado']:['Casa','Anterior','Pagado','Teórico','Deuda','A favor','Estado'];
+ const xs=isHouse?[46,550]:extra?[46,190,300,411,460]:[46,149,230,310,380,453,473];
+ const format=e=>isHouse?[e.date,money(e.amount)]:extra?[label(e.id),money(e.expected),money(e.paid),money(e.debt),names[e.status]]:[label(e.id),...[e.opening,e.paid,e.expected,e.debt,e.credit].map(money),names[e.status]];
+ const dark='.09 .23 .26',teal='.03 .43 .36',soft='.92 .97 .96',white='1 1 1',gray='.32 .42 .46',rust='.69 .25 .11';
+ const enc=s=>String(s).replace(/[−–]/g,'-').replace(/[^\x20-\x7e]|[()\\]/g,c=>'\\'+c.charCodeAt(0).toString(8).padStart(3,'0'));
+ const pages=Math.max(1,Math.ceil(list.length/20));
+ const objects=['<< /Type /Catalog /Pages 2 0 R >>',`<< /Type /Pages /Count ${pages} /Kids [${Array.from({length:pages},(_,i)=>(5+i*2)+' 0 R').join(' ')}] >>`,...['Helvetica','Helvetica-Bold'].map(font=>'<< /Type /Font /Subtype /Type1 /BaseFont /'+font+' /Encoding /WinAnsiEncoding >>')];
+ for(let p=0;p<pages;p++){
+ let content='';
+ function box(x,y,w,h,color){content+=`${color} rg ${x} ${842-y-h} ${w} ${h} re f\n`}
+ function print(x,y,s,size=10,bold=false,color=dark){content+=`${color} rg BT /F${bold?2:1} ${size} Tf ${x} ${842-y} Td (${enc(s)}) Tj ET\n`}
+ box(0,0,595,106,dark);box(0,106,595,4,teal);
+ print(35,29,'MULTICONDOMINIO   /   CONDOMINIO LOS CEIBOS',10,true,'.65 .93 .84');
+ print(466,29,'Datos ficticios',10,true,white);
+ print(35,63,title,21,true,white);print(35,87,sub,11,false,white);
+ const w=528/stats.length;
+ stats.forEach(([name,v],i)=>{const x=35+i*w;box(x,128,w-4,56,soft);print(x+10,148,name,9,true,gray);print(x+10,170,bs(v),12,true,i===2&&v?rust:teal)});
+ print(35,208,detail,12,true);
+ print(381,208,isHouse?'Saldo anterior   '+bs(r.opening):'Totales de las 19 casas en Bs',9,false,gray);
+ box(35,221,524,24,teal);
+ columns.forEach((s,i)=>print(xs[i]-(i&&(isHouse||i<columns.length-1)?s.length*4.7:0),237,s,9,true,white));
+ list.slice(20*p,20*p+20).forEach((e,j)=>{
+ const y=245+23*j;
+ if(j%2===0)box(35,y,524,23,'.96 .98 .98');
+ format(e).forEach((v,i)=>{
+ const numeric=i>0&&(isHouse||i<columns.length-1);
+ const dx=numeric?[...v].reduce((s,c)=>s+('.,'.includes(c)?2.78:c==='−'?3.33:5.56),0):0;
+ print(xs[i]-dx,y+15,v,10,!numeric,(!isHouse&&i===columns.length-1)?(e.debt?rust:teal):dark);
+ });
+ });
+ if(!list.length)print(46,268,'Sin registros para este filtro.',10,false,gray);
+ if(isHouse){
+ print(35,729,'Aportes extraordinarios del período',10,true,teal);
+ const funds=projects.filter(pr=>state.year==='all'||pr.date.startsWith(state.year));
+ if(!funds.length)print(35,749,'Sin aportes en este período.',10,false,gray);
+ funds.forEach((pr,j)=>{const c=contributions(pr)[r.id-1];print(35,748+j*16,pr.title+'   ·   '+bs(pr.price)+'   ·   '+(c.date?'Pagado el '+c.date:'Pendiente'),10)});
+ }else print(35,733,extra?'Los aportes se contabilizan por separado de las expensas.':'La deuda incluye el saldo anterior. Los aportes se detallan por separado.',10,false,gray);
+ if(!extra&&currentMonths().some(k=>gaps.includes(k)))print(35,784,'Enero y febrero de 2026 están pendientes de verificación bancaria.',9,false,gray);
+ box(35,797,524,1,soft);print(35,814,'Demostración local   ·   19 dic 2026   ·   Datos ficticios',9,false,gray);print(487,814,'Página '+(p+1)+' de '+pages,9,false,gray);
+ objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${6+2*p} 0 R >>`,`<< /Length ${content.length} >>\nstream\n${content}endstream`);
+ }
+ let file='%PDF-1.4\n',xref='xref\n0 '+(objects.length+1)+'\n0000000000 65535 f \n';
+ objects.forEach((obj,i)=>{xref+=String(file.length).padStart(10,'0')+' 00000 n \n';file+=(i+1)+' 0 obj\n'+obj+'\nendobj\n'});
+ file+=xref+`trailer\n<< /Size ${objects.length+1} /Root 1 0 R >>\nstartxref\n${file.length}\n%%EOF\n`;
+ const a=document.createElement('a'),url=URL.createObjectURL(new Blob([file],{type:'application/pdf'}));
+ a.href=url;a.download='Los-Ceibos-'+(isHouse?'Casa-'+pad(r.id):extra?'Aporte':'Resumen')+'-'+(extra?project.date:isHouse&&state.month?state.month:state.year==='all'?'historico':state.year)+'.pdf';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+</script>
+<script>'use strict';
+// Ejemplo determinista creado sin conexiones ni archivos de datos.
+const $=id=>document.getElementById(id);
+const icon=id=>`<svg class="icon" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+document.querySelectorAll('[data-i]').forEach(n=>n.outerHTML=icon(n.dataset.i));
+const pad=n=>String(n).padStart(2,'0');
+const money=n=>(n<0?'−':'')+Math.floor(Math.abs(n)/100).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+pad(Math.abs(n)%100);
+const bs=n=>'Bs '+money(n);
+const label=n=>'Casa '+pad(n);
+const sum=(arr,key)=>arr.reduce((s,e)=>s+e[key],0);
+const months='Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic'.split(' ');
+const monthName=k=>months[Number(k.slice(-2))-1]+' '+k.slice(0,4);
+const monthKeys=Array.from({length:40},(_,i)=>Math.floor((i+8)/12)+2023+'-'+pad((i+8)%12+1));
+const years=[...new Set(monthKeys.map(k=>k.slice(0,4)))].reverse();
+const fee=55000;
+const gaps=['2026-01','2026-02'];
+const units=[0,2,-1,0,1,0,3,-2,0,2,0,-1,0,4,1,0,0,2,-1];
+const projects=[
+ {title:'Renovación del portón',date:'2026-10',price:25000,absent:[4,6,14],ico:'Fence'},
+ {title:'Iluminación del jardín',date:'2026-04',price:18000,absent:[2,8],ico:'Lamp'}];
+const homes=units.map((amount,i)=>{
+ const id=i+1;
+ const payments=monthKeys.map((k,j)=>{
+   let count=1;
+   if(j>=40-Math.max(0,amount)) count=0;
+   if(j===39 && amount<0)count=1-amount;
+   // Pagos acumulados en meses diferentes, incluidos los que cruzan un año.
+   const prev=(i%3===1?15:4+((i*3)%22));
+   if(j===prev)count--;
+   if(j===prev+1)count++;
+   if(i%4===0 && j===28)count--;
+   if(i%4===0 && j===29)count++;
+   const day=1+((id*7+j*3)%17);
+   return {k,day,date:pad(day)+'/'+k.slice(5)+'/'+k.slice(0,4),amount:count*fee};
+ });
+ return {id,payments};
+});
+const statuses=['Todas','Al día','Con deuda','A favor'];
+const state={page:'resumen',house:1,year:'all',status:0,month:'',project:0,contrib:0};
+function currentMonths(){return monthKeys.filter(m=>state.year==='all'||m.startsWith(state.year))}
+function accounts(){
+ const range=currentMonths(),from=range[0],expected=range.length*fee;
+ return homes.map(({id,payments})=>{
+   const before=payments.filter(m=>m.k<from);
+   const opening=before.length*fee-sum(before,'amount');
+   const items=payments.filter(m=>range.includes(m.k));
+   const paid=sum(items,'amount'),net=opening+expected-paid;
+   return {id,paid,expected,opening,items,debt:Math.max(net,0),credit:Math.max(-net,0),status:net>0?2:net<0?3:1};
+ });
+}
+function contributions(p){
+ return homes.map(({id})=>{
+ const missing=p.absent.includes(id);
+ const date=pad(1+(id*5)%26)+'/'+p.date.slice(-2)+'/'+p.date.slice(0,4);
+ return {id,expected:p.price,paid:missing?0:p.price,debt:missing?p.price:0,status:missing?2:1,date:missing?'':date};
+ });
+}
+const period=()=>{const list=currentMonths();return monthName(list[0])+' – '+monthName(list.at(-1))};
+const badge=(s,extra=false)=>`<span class="badge ${['','paid','due','plus'][s]}">${extra?(s===1?'Pagado':'Pendiente'):statuses[s]}</span>`;
+const selectYear=()=>`<label class="select">${icon('CalendarDays')}<select aria-label="Año del informe" id="year">${['all',...years].map(y=>`<option value="${y}" ${state.year===y?'selected':''}>${y==='all'?'Todos los años':y}</option>`).join('')}</select>${icon('ChevronDown')}</label>`;
+const pdfBtn=()=>`<button class="btn primary" data-action="pdf">${icon('Download')}Descargar PDF</button>`;
+function metric(title,value,ico,style){
+ return `<article class="stat ${style}"><div class="stat-head"><span class="box">${icon(ico)}</span>${title}</div><div class="money">${typeof value==='number'?`<small>Bs</small>${money(value)}`:value}</div></article>`;
+}
+const stats=rows=>`<div class="stats">${metric('Total pagado',sum(rows,'paid'),'Wallet','main')}${metric('Total teórico',sum(rows,'expected'),'ChartNoAxesCombined','total')}${metric('Deuda estimada',sum(rows,'debt'),'CircleAlert','red')}${metric('Saldo a favor',sum(rows,'credit'),'HandCoins','green')}</div>`;
+const anter=rows=>state.year!=='all'&&rows.some(r=>r.opening!==0);
+const amount=(v,cls='')=>`<span class="wide ${v?cls:'zero'}">${v?money(v):'—'}</span>`;
+function rowList(rows,extra=false){
+ const active=extra?state.contrib:state.status;
+ const cols=extra?['Casa','Esperado (Bs)','Pagado (Bs)','Pendiente (Bs)','Estado']:['Casa',...(anter(rows)?['Anterior (Bs)']:[]),'Pagado (Bs)','Teórico (Bs)','Deuda (Bs)','A favor (Bs)','Estado'];
+ const options=extra?['Todas','Pagado','Pendiente']:statuses;
+ return `<section class="panel ${extra?'aporte':anter(rows)?'anterior':''}"><div class="heading">
+ <h3 class="section-title">${icon('House')}Estado por casa</h3>
+ <div class="filters" role="group" aria-label="Filtrar casas">${options.map((s,i)=>`<button data-filter="${i}" aria-pressed="${active===i}" class="${active===i?'on':''}">${s}<span>${i?rows.filter(r=>r.status===i).length:rows.length}</span></button>`).join('')}</div></div>
+ <div class="gridrow cols" aria-hidden="true">${cols.map((c,j)=>`<span class="${j===cols.length-1?'status':''}">${c}</span>`).join('')}</div>
+ ${rows.filter(r=>!active||r.status===active).map(r=>`<button class="gridrow entry" data-house="${r.id}" aria-label="${label(r.id)}, ${options[r.status]}, pagado ${bs(r.paid)}, ${r.credit?'a favor '+bs(r.credit):'pendiente '+bs(r.debt)}. Ver detalle">
+ <span class="home"><span class="box">${icon('House')}</span><span>${label(r.id)}<span class="onlyMobile">Pagado ${bs(r.paid)}</span></span></span>
+ ${extra?amount(r.expected)+amount(r.paid):((anter(rows)?amount(r.opening):'')+amount(r.paid)+amount(r.expected))}
+ ${amount(r.debt,'redText')}${extra?'':amount(r.credit,'greenText')}
+ <span class="status">${badge(r.status,extra)}${r.debt||r.credit?`<span class="onlyMobile ${r.debt?'redText':'greenText'}">${bs(r.debt||r.credit)}</span>`:''}</span>
+ ${icon('ChevronRight')}</button>`).join('')||'<p class="empty">No hay casas en este estado.</p>'}</section>`;
+}
+function info(s){return `<div class="note">${icon('Info')}<span>${s}</span></div>`}
+function overview(){
+ const rows=accounts();
+ return `<div class="bar"><div><h2>Resumen general</h2><p class="sub">${period()} · 19 casas</p></div><div class="actions">${selectYear()}${pdfBtn()}</div></div>
+ ${stats(rows)}${rowList(rows)}
+ <div class="summaryNote">${info('El saldo incluye las cuotas del período y el saldo anterior de cada casa. '+(currentMonths().some(k=>gaps.includes(k))?'Enero y febrero de 2026 están pendientes de verificación bancaria. ':'')+'Los aportes extraordinarios se muestran por separado.')}</div>`;
+}
+function monthly(r){
+ const keys=currentMonths(),yrs=[...new Set(keys.map(k=>k.slice(0,4)))];
+ const hasGap=keys.some(k=>gaps.includes(k));
+ const items=[['normal','Una cuota'],['over','Más de una'],['pending','Sin pago'],...(hasGap?[['manual','Manual'],['wait','Por verificar']]:[]),['','Fuera del período']];
+ return `<section class="panel"><div class="heading"><h3 class="section-title">${icon('CalendarDays')}Pagos por mes</h3><div class="legend">${items.map(([c,t])=>`<span><b class="${c||'na'}"></b>${t}</span>`).join('')}</div></div>
+ <div class="matrix"><div class="months"><span>Año</span>${months.map(m=>`<span>${m}</span>`).join('')}</div>
+ ${yrs.map(y=>`<div class="year"><strong>${y}</strong>${months.map((n,i)=>{
+ const k=y+'-'+pad(i+1),m=r.items.find(q=>q.k===k),mm=`<small class="onlyMobile">${n}</small>`;
+ if(!m)return `<span class="month">${mm}—</span>`;
+ const gap=gaps.includes(k);
+ const kind=gap?(m.amount?'manual':'wait'):(m.amount>fee?'over':m.amount?'normal':'pending');
+ const val=m.amount?money(m.amount).replace(',00',''):gap?'Revisar':'—';
+ return `<button class="month ${kind} ${k===state.month?'active':''}" aria-pressed="${state.month===k}" data-month="${k}" aria-label="${monthName(k)} · ${m.amount?bs(m.amount):gap?'Por verificar':'Sin pago'}">${mm}${val}</button>`;
+ }).join('')}</div>`).join('')}
+ ${info('Tocá un mes para filtrar los depósitos.'+(hasGap?' Enero y febrero de 2026 tienen cuota y están pendientes de extracto. Los pagos manuales ya descuentan del saldo.':''))}</div></section>`;
+}
+function family(){
+ const r=accounts()[state.house-1];
+ const rows=r.items.filter(m=>m.amount&&(!state.month||state.month===m.k)).reverse();
+ const extras=projects.filter(p=>state.year==='all'||p.date.startsWith(state.year));
+ return `<div class="bar"><div><div class="houseTitle">
+ <button class="square" data-action="back" aria-label="Volver al listado" title="Volver al listado">${icon('ArrowLeft')}</button>
+ <button class="pick" data-action="pick">${icon('House')}${label(r.id)}${icon('ChevronDown')}</button>
+ <button class="square" data-step="-1" aria-label="Casa anterior">${icon('ChevronLeft')}</button>
+ <button class="square" data-step="1" aria-label="Casa siguiente">${icon('ChevronRight')}</button>
+ ${badge(r.status)}</div><div class="meta">${period()} · Saldo anterior ${bs(r.opening)}</div></div>
+ <div class="actions">${selectYear()}${pdfBtn()}</div></div>
+ ${stats([r])}${monthly(r)}
+ <div class="split"><section id="deposits" class="panel"><div class="heading"><h3 class="section-title">${icon('ReceiptText')}Depósitos</h3>${state.month?`<button class="tiny" data-action="reset">${monthName(state.month)} ${icon('X')}</button>`:`<span class="sub">${rows.length} registros</span>`}</div>
+ <table><thead><tr><th>Fecha</th><th>Monto (Bs)</th></tr></thead><tbody>${rows.map(m=>`<tr><td>${m.date}</td><td>${money(m.amount)}</td></tr>`).join('')}</tbody></table>
+ ${!rows?`<p class="empty">${gaps.includes(state.month)?'Falta verificar el extracto de este mes.':'Sin depósitos registrados en este período.'}</p>`:''}</section>
+ <section class="panel" id="extra"><div class="heading"><h3 class="section-title">${icon('Layers')}Aportes extraordinarios</h3></div>
+ ${extras.map(p=>{const c=contributions(p)[r.id-1];return `<div class="detail"><div class="detail-head"><strong>${p.title}</strong>${badge(c.status,true)}</div><p>${c.date||'Pendiente'} · ${bs(p.price)}</p></div>`}).join('')||'<p class="empty">Sin aportes en este período.</p>'}</section></div>`;
+}
+function contributionsPage(){
+ const p=projects[state.project],rows=contributions(p);
+ return `<div class="bar"><div><h2>Aportes extraordinarios</h2><p class="sub">Independientes de las expensas mensuales</p></div>${pdfBtn()}</div>
+ <div class="projects">${projects.map((pr,i)=>`<button data-project="${i}" class="project ${p===pr?'on':''}" aria-pressed="${p===pr}"><span class="box">${icon(pr.ico)}</span><span>${pr.title}<small>${monthName(pr.date)} · ${bs(pr.price)} por casa</small></span>${p===pr?icon('CircleCheck'):''}</button>`).join('')}</div>
+ <div class="stats">${metric('Recaudado',sum(rows,'paid'),'Wallet','main')}${metric('Total esperado',sum(rows,'expected'),'ChartNoAxesCombined','total')}${metric('Pendiente',sum(rows,'debt'),'CircleAlert','red')}${metric('Casas al día',(19-p.absent.length)+' de 19','House','green')}</div>
+ ${rowList(rows,true)}`;
+}
+
+const phone=$('phone'),picker=$('picker'),view=$('view');
+let backTo='resumen', savedY=0;
+function render(top=false){
+ for(const el of document.querySelectorAll('nav button')){
+ if(el.dataset.nav===state.page)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');
+ }
+ view.innerHTML=state.page==='resumen'?overview():state.page==='casas'?family():contributionsPage();
+ if(top)window.scrollTo(0,0);
+}
+function openHouse(n){
+ if(state.page!=='casas'){backTo=state.page;savedY=scrollY}
+ if(state.page==='aportes')state.year='all';
+ state.house=n;state.month='';state.page='casas';render(true);
+ if(backTo==='aportes')$('extra').scrollIntoView({block:'center'});
+}
+function openPicker(){
+ picker.querySelector('.houses').innerHTML=homes.map(h=>`<button class="${h.id===state.house?'on':''}" data-house="${h.id}" aria-label="${label(h.id)}">${icon('House')}${pad(h.id)}</button>`).join('');
+ picker.showModal();
+}
+function navigate(name){
+ if(name==='casas'){openHouse(state.house);return}
+ state.page=name;state.month='';render(true);
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');
+ if(!b)return;
+ const d=b.dataset;
+ if(d.nav)return navigate(d.nav);
+ if(d.close)return $(d.close).close();
+ if(d.house){if(picker.open)picker.close();return openHouse(+d.house)}
+ if(d.filter){state[state.page==='aportes'?'contrib':'status']=+d.filter;render();return}
+ if(d.project){state.project=+d.project;state.contrib=0;render();return}
+ if(d.step){state.house=(state.house-1+19+Number(d.step))%19+1;state.month='';render();return}
+ if(d.month){state.month=state.month===d.month?'':d.month;render();if(innerWidth<=760)$('deposits').scrollIntoView({block:'start'});return}
+ if(d.action==='pick')openPicker();
+ if(d.action==='back'){state.page=backTo;render();scrollTo(0,savedY)}
+ if(d.action==='reset'){state.month='';render()}
+ if(d.action==='pdf')download();
+});
+document.addEventListener('change',ev=>{
+ if(ev.target.id==='year'){state.year=ev.target.value;state.month='';render()}
+});
+if(self!==top){
+ $('mobile').hidden=true;
+ try {
+ const q=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+ for(const [k,valid] of Object.entries({page:['casas','resumen','aportes'],house:homes.map(r=>r.id),year:['all',...years],month:['',...monthKeys],status:[0,1,2,3],project:[0,1],contrib:[0,1,2]})){
+ if(valid.includes(q[k]))state[k]=q[k];
+ }
+ }catch{}
+}else{
+ $('mobile').onclick=()=>{
+ const frame=document.createElement('iframe');
+ frame.title='Vista para celulares';
+ frame.src=location.href.split('#')[0]+'#'+encodeURIComponent(JSON.stringify(state));
+ $('frame').replaceChildren(frame);phone.showModal();
+ };
+}
+phone.onclose=()=>$('frame').replaceChildren();
+for(const modal of [phone,picker]){
+ modal.addEventListener('click',ev=>{if(ev.target===modal)modal.close()});
+ modal.oncancel=()=>modal.close();
+}
+render();
+
+</script>
+</body></html>
