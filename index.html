@@ -393,10 +393,10 @@ SOFTWARE.
 
 <div class="heroText"><div class="overline">Estado de expensas</div>
 <h1>Condominio Los Ceibos</h1>
-<div class="last"><i data-i="Clock3"></i>Actualizado el 19 dic 2026 <span>·</span> 10:30</div></div>
+<div class="last"><i data-i="Clock3"></i>Demo publicada el 19/12/2026 · 18:46:34</div></div>
 </section>
 <div id="view"></div>
-<footer><span>Condominio Los Ceibos · 19 casas</span><span>Demostración local con datos ficticios</span></footer>
+<footer><span>Condominio Los Ceibos · 19 casas</span><span>Demostración con datos ficticios</span></footer>
 </main>
 <dialog id="phone"><div class="phoneBar"><strong>Vista móvil</strong><button class="square" data-close="phone" aria-label="Cerrar vista móvil"><i data-i="X"></i></button></div><div id="frame"></div></dialog>
 <dialog id="picker"><div class="phoneBar"><strong>Elegí una casa</strong><button class="square" data-close="picker" aria-label="Cerrar selector"><i data-i="X"></i></button></div><div class="houses"></div></dialog>
@@ -451,7 +451,7 @@ function download(){
  funds.forEach((pr,j)=>{const c=contributions(pr)[r.id-1];print(35,748+j*16,pr.title+'   ·   '+bs(pr.price)+'   ·   '+(c.date?'Pagado el '+c.date:'Pendiente'),10)});
  }else print(35,733,extra?'Los aportes se contabilizan por separado de las expensas.':'La deuda incluye el saldo anterior. Los aportes se detallan por separado.',10,false,gray);
  if(!extra&&currentMonths().some(k=>gaps.includes(k)))print(35,784,'Enero y febrero de 2026 están pendientes de verificación bancaria.',9,false,gray);
- box(35,797,524,1,soft);print(35,814,'Demostración local   ·   19 dic 2026   ·   Datos ficticios',9,false,gray);print(487,814,'Página '+(p+1)+' de '+pages,9,false,gray);
+ box(35,797,524,1,soft);print(35,814,'Demostración   ·   19/12/2026 · 18:46:34   ·   Datos ficticios',9,false,gray);print(487,814,'Página '+(p+1)+' de '+pages,9,false,gray);
  objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${6+2*p} 0 R >>`,`<< /Length ${content.length} >>\nstream\n${content}endstream`);
  }
  let file='%PDF-1.4\n',xref='xref\n0 '+(objects.length+1)+'\n0000000000 65535 f \n';
